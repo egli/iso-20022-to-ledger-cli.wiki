@@ -1,0 +1,24 @@
+We want to classify new transactions and assign them to an account.
+For that we want to use a [[https://en.wikipedia.org/wiki/Naive_Bayes_classifier][Naive Bayes classifier]]. Since we mostly deal
+with very short descriptions of a translation it seems to be best to
+use [[https://en.wikipedia.org/wiki/Naive_Bayes_classifier#Bernoulli_naive_Bayes][Bernoulli naive Bayes]], as explained in [[https://en.wikipedia.org/wiki/Naive_Bayes_classifier#Parameter_estimation_and_event_models][Parameter estimation and
+event models]].
+
+[[https://www.researchgate.net/publication/221650814_Spam_Filtering_with_Naive_Bayes_-_Which_Naive_Bayes][Spam Filtering with Naive Bayes - Which Naive Bayes?]] indicates that
+Multinomial Naive Bayes with Boolean attributes is best. It is a
+variation of Multinomial Naive Bayes, using token frequency attributes
+
+Data Science from Scratch, 2nd Edition has a very nice chapter on
+[[https://learning.oreilly.com/library/view/data-science-from/9781492041122/ch13.html][Naive Bayes]] with a simple implementation (in Python). It seems to use
+[[https://en.wikipedia.org/wiki/Naive_Bayes_classifier#Multinomial_naive_Bayes][Multinomial naive Bayes]].
+
+[[https://github.com/tomszilagyi][Tom Szilagyi]] has a very interesting implementation of Naive Bayes in
+his [[https://github.com/tomszilagyi/banks2ledger][banks2ledger]]. There's a detailed explanation in [[http://tomszilagyi.github.io/payment-matching/][Payment matching
+done right]]. Not sure which version of Naive Bayes he implements.
+
+[[https://github.com/cloudkj/lambda-ml][lambda-ml]] has a a simple and [[https://github.com/cloudkj/lambda-ml/blob/master/src/lambda_ml/naive_bayes.clj][very concise implementation]] of Gaussian
+naive Bayes.
+
+Robert M. Johnson has a series of very thorough articles about [[https://mattshomepage.com/articles/2016/Jun/07/nb_classifier/][Naive
+Bayes Classifier]] and in particular the [[https://mattshomepage.com/articles/2016/Jun/07/bernoulli_nb/][Bernoulli Naive Bayes
+Classifier]] (with code) and the [[https://mattshomepage.com/articles/2016/Jun/26/multinomial_nb/][Multinomial Naive Bayes Classifier]].
