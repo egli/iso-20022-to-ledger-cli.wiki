@@ -22,3 +22,5 @@ naive Bayes.
 Robert M. Johnson has a series of very thorough articles about [[https://mattshomepage.com/articles/2016/Jun/07/nb_classifier/][Naive
 Bayes Classifier]] and in particular the [[https://mattshomepage.com/articles/2016/Jun/07/bernoulli_nb/][Bernoulli Naive Bayes
 Classifier]] (with code) and the [[https://mattshomepage.com/articles/2016/Jun/26/multinomial_nb/][Multinomial Naive Bayes Classifier]].
+
+Maybe the best introduction to Naive Bayes can be found in the chapter [[https://nlp.stanford.edu/IR-book/pdf/13bayes.pdf][Text classification & Naive Bayes]] of the book [[https://nlp.stanford.edu/IR-book/][Introduction to Information Retrieval]] by Cambridge University Press.
